@@ -1,0 +1,7 @@
+akshare
+numpy
+pandas
+pyarrow
+scikit-learn
+joblib
+pytest

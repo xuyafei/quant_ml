@@ -1,0 +1,25 @@
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+
+# Python environments and caches
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Downloaded data and generated outputs
+/data/
+/models/
+/reports/
+*.log
+
+# Local editor files and backups
+.DS_Store
+*.bak
+*.swp
