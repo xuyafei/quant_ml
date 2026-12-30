@@ -1,0 +1,8 @@
+numpy
+faiss-cpu
+jieba==0.42.1
+sentence-transformers>=5,<7
+pydantic>=2,<3
+python-dotenv
+openai>=1
+pytest

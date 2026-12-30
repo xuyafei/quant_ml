@@ -1,6 +1,6 @@
 # AI 与量化开发课程
 
-课程总览列出了 80 天的学习计划。当前收录第 1 至 44 天，按学习顺序排列。PDF 带有章节书签，可按目录跳转。
+课程总览列出了 80 天的学习计划。当前收录第 1 至 45 天，按学习顺序排列。PDF 带有章节书签，可按目录跳转。
 
 ## 课程总览
 
@@ -66,3 +66,4 @@
 42 | Embedding：让计算机理解金融文本的语义 | [Markdown](markdown/Day-42-Embedding——让计算机理解金融文本的语义.md) | [PDF](pdf/Day-42-Embedding——让计算机理解金融文本的语义.pdf)
 43 | Vector Database：构建本地金融文本向量数据库 | [Markdown](markdown/Day-43-Vector-Database——构建本地金融文本向量数据库.md) | [PDF](pdf/Day-43-Vector-Database——构建本地金融文本向量数据库.pdf)
 44 | RAG 原理：构建基于金融文档的智能问答系统 | [Markdown](markdown/Day-44-RAG——构建基于金融文档的智能问答系统.md) | [PDF](pdf/Day-44-RAG——构建基于金融文档的智能问答系统.pdf)
+45 | RAG 进阶：Chunk、混合检索、Rerank 与召回率优化 | [Markdown](markdown/Day-45-RAG进阶——Chunk、混合检索、Rerank与召回率优化.md) | [PDF](pdf/Day-45-RAG进阶——Chunk、混合检索、Rerank与召回率优化.pdf)
